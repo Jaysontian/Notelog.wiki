@@ -4,5 +4,5 @@
 ### Download Notelog
 
 Version 1.0.0 Demo: 
-* Mac: [Download](releases)
+* Mac: [Download](https://github.com/Jaysontian/Notelog/releases)
 * Windows: Unavailable
