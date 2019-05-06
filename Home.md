@@ -1,1 +1,2 @@
+![](https://drive.google.com/open?id=1U-s2xbw4CvW0G0iEY7Hfy3jOAFBRXchT)
 Notelog Demo: [Download](https://drive.google.com/a/ucc.on.ca/uc?export=download&confirm=Xhje&id=1Zm8Ssw0a5vvAawHPrJmTytH2akLdzQCc)
